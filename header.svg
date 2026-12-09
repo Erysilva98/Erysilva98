@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-labelledby="title desc">
+  <title id="title">Erimilson Silva — Full Stack Developer</title>
+  <desc id="desc">Software Engineering. React, Next.js, TypeScript e Python.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#14344b"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#38bdf8" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0ea5e9"/>
+      <stop offset="1" stop-color="#67e8f9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="340" rx="18" fill="url(#background)"/>
+  <rect width="1280" height="340" rx="18" fill="url(#grid)"/>
+  <path d="M1010 0H1262Q1280 0 1280 18V322Q1280 340 1262 340H825L1120 0Z" fill="#38bdf8" opacity=".037"/>
+  <g fill="none" stroke="#38bdf8" stroke-width="2" opacity=".25">
+    <path d="M72 78V50H100 M1180 50H1208V78 M72 262V290H100 M1180 290H1208V262"/>
+    <path d="M120 170H225L248 147 M1032 193L1055 170H1160" stroke-dasharray="3 6"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <text x="640" y="71" font-family="monospace" font-size="19" font-weight="600" letter-spacing="5" fill="#7dd3fc">SOFTWARE ENGINEERING</text>
+    <text x="640" y="154" font-size="68" font-weight="700" letter-spacing="-1.5" fill="#f8fafc">Erimilson Silva</text>
+    <text x="640" y="202" font-size="30" font-weight="500" fill="#cbd5e1">Full Stack Developer</text>
+    <text x="640" y="257" font-family="monospace" font-size="21" fill="#7dd3fc">React · Next.js · TypeScript · Python</text>
+  </g>
+  <rect x="574" y="304" width="132" height="5" rx="2.5" fill="url(#accent)"/>
+</svg>
