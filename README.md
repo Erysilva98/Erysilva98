@@ -56,8 +56,6 @@ Tenho interesse especial em desenvolvimento backend, arquitetura de aplicações
 - **Moura Tech (2022–2024):** formação em desenvolvimento Full Stack.
 - **Projetos autorais e acadêmicos:** desenvolvimento de aplicações voltadas à educação, organização financeira e integração de sistemas.
 
-[Veja meus pull requests no HoraMais →](https://github.com/jardimdesoftware/horamais/pulls?q=is%3Apr+author%3AErysilva98)
-
 ## Formação
 
 - **Bacharelado em Engenharia de Software** — IFPE, Campus Belo Jardim (em andamento).
