@@ -1,6 +1,6 @@
 <!-- Cabeçalho personalizado | Erimilson Silva -->
 <div align="center">
-  <img src="./assets/header.svg" width="100%" alt="Erimilson Silva — Full Stack Developer | React, Next.js, TypeScript e Python">
+  <img src="./header.svg" width="100%" alt="Erimilson Silva — Full Stack Developer | React, Next.js, TypeScript e Python">
 
   <p><strong>Desenvolvimento de software do front-end à API, com foco em soluções úteis e bem estruturadas.</strong></p>
 
