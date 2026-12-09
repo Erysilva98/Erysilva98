@@ -23,18 +23,6 @@ Construo aplicações web, integro interfaces a APIs REST e participo de projeto
 
 Tenho interesse especial em desenvolvimento backend, arquitetura de aplicações, automação e soluções que resolvam problemas reais.
 
-## Projetos selecionados
-
-| Projeto | O que desenvolvemos | Stack |
-| :--- | :--- | :--- |
-| **[VisoSmart](https://github.com/Erysilva98/VisoSmart)** · [Demo](https://erysilva98.github.io/VisoSmart/) | Aplicação PWA de educação e organização financeira pessoal. | React · TypeScript · Vite |
-| **[HoraMais](https://github.com/jardimdesoftware/horamais)** · [Minhas contribuições](https://github.com/jardimdesoftware/horamais/pulls?q=is%3Apr+author%3AErysilva98) | Sistema colaborativo de envio e validação de atividades complementares no ensino superior. | Next.js · .NET · PostgreSQL · Docker |
-| **[Agente IA](https://github.com/Erysilva98/Agente_IA)** | MVP de um assistente de educação financeira com análise de planilhas. | Python · Flask · Pandas |
-| **[MathQuest](https://github.com/ingriidssantoss/math-quest)** | Plataforma colaborativa gamificada de ensino de análise combinatória. | Next.js · TypeScript · Docker |
-| **[ApoiaBJ-OO](https://github.com/Erysilva98/IFPE-BDOO_Java)** | Projeto acadêmico de persistência orientada a objetos aplicado à gestão escolar. | Java · Maven · JPA · ObjectDB |
-
-[Explore todos os meus repositórios →](https://github.com/Erysilva98?tab=repositories)
-
 ## Stack tecnológica
 
 **Front-end**
@@ -66,7 +54,6 @@ Tenho interesse especial em desenvolvimento backend, arquitetura de aplicações
 ## Experiência e colaboração
 
 - **Moura Tech (2022–2024):** formação em desenvolvimento Full Stack.
-- **HoraMais:** contribuições por meio de pull requests, incluindo funcionalidades administrativas, refatoração e correções no processo de build.
 - **Projetos autorais e acadêmicos:** desenvolvimento de aplicações voltadas à educação, organização financeira e integração de sistemas.
 
 [Veja meus pull requests no HoraMais →](https://github.com/jardimdesoftware/horamais/pulls?q=is%3Apr+author%3AErysilva98)
